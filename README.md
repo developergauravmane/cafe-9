@@ -156,5 +156,6 @@ To create more than just a café website — an immersive digital brand experien
 </p>
 
 <p align="center">
-  Designed & Developed by **Gaurav Mane**
+  Crafted & Engineered by **Gaurav Mane**  
+*Creative Web Developer & Digital Experience Designer*
 </p>
