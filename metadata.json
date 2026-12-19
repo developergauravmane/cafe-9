@@ -1,6 +1,0 @@
-{
-  "name": "Cafe #9 Umarkhed",
-  "description": "Discover Cafe #9 in Umarkhed – explore delicious food, coffee, warm ambience, special celebrations, and the interactive digital menu.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
