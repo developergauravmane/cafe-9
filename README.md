@@ -151,11 +151,21 @@ To create more than just a café website — an immersive digital brand experien
 
 ---
 
+---
+
 <p align="center">
-  **CAFE #9 IS ALWAYS FINE. ☕**
+  ☕ <strong>CAFE #9 IS ALWAYS FINE.</strong>
 </p>
 
 <p align="center">
-  Crafted & Engineered by **Gaurav Mane**  
-*Creative Web Developer & Digital Experience Designer*
+  A Digital Experience Crafted by
+  <strong>Gaurav Mane</strong>
+</p>
+
+<p align="center">
+  <em>Creative Developer • UI/UX Designer • Digital Experience Creator</em>
+</p>
+
+<p align="center">
+  © 2026 Cafe #9. All Rights Reserved.
 </p>
