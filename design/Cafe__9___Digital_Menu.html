@@ -1,0 +1,617 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Menu | Cafe #9 Umarkhed</title>
+  <meta name="description" content="Explore Cafe #9&#39;s Digital Menu in Umarkhed – pizzas, burgers, cold coffee, sandwiches, brownies, milkshakes, and snacks.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="67c19bf4ed6c2c02===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#080808',
+        'charcoal': '#171717',
+        'golden-yellow': '#F5C400',
+        'warm-gold': '#C58A25',
+        'cream': '#F5EBDD',
+        'white': '#FFFFFF',
+        'primary': '#F5C400',
+        'on-primary': '#080808',
+        'secondary': '#C58A25',
+        'on-secondary': '#080808',
+        'surface': '#080808',
+        'on-surface': '#F5EBDD',
+        'surface-container-low': '#121110',
+        'surface-container': '#171717',
+        'on-surface-container': '#FFFFFF',
+        'surface-container-high': '#22201E',
+        'on-surface-variant': '#D1C5AB',
+        'outline': '#807660',
+        'outline-variant': '#37301D',
+        'primary-10': '#241A00',
+        'primary-20': '#3D2F00',
+        'primary-90': '#FFE08B',
+        'secondary-20': '#442B00',
+        'secondary-80': '#FDBA52',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'surface-exit': '220ms',
+        'card-tilt': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'card-tilt': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+        'card-tilt': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tilt-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .float-card {
+      animation: floatCard 5.5s ease-in-out infinite;
+    }
+    .float-card:hover {
+      animation-play-state: paused;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .tilt-card { transform: none !important; }
+      .float-card { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- STICKY NAVIGATION BAR (Shared Shell) -->
+  <header id="site-navbar" class="fixed top-0 left-0 right-0 z-40 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../cafe9-home/Cafe9Home.html#home" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg">
+        <svg viewBox="0 0 120 120" class="w-10 h-10 shrink-0" aria-hidden="true">
+          <circle cx="60" cy="60" r="54" fill="#080808" stroke="#C58A25" stroke-width="3"></circle>
+          <text x="60" y="42" text-anchor="middle" fill="#F5EBDD" font-family="Poppins, sans-serif" font-size="11" font-weight="600" letter-spacing="2">CAFE</text>
+          <text x="60" y="82" text-anchor="middle" fill="#F5C400" font-family="Playfair, serif" font-size="40" font-weight="700">#9</text>
+        </svg>
+        <span class="font-title text-title-lg text-on-surface-container tracking-wide" data-design-text-token="title-lg">CAFE #9</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../cafe9-home/Cafe9Home.html#home" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="../cafe9-home/Cafe9Home.html#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <a href="#menu-categories" class="font-label text-label-lg text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Menu</a>
+        <a href="../cafe9-home/Cafe9Home.html#celebrations" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Celebrations</a>
+        <a href="../cafe9-home/Cafe9Home.html#gallery" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Gallery</a>
+        <a href="../cafe9-home/Cafe9Home.html#facilities" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Facilities</a>
+        <a href="../cafe9-home/Cafe9Home.html#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="https://www.instagram.com/cafe9_umarkhed/" target="_blank" rel="noopener noreferrer" aria-label="Follow Cafe #9 on Instagram" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+        </a>
+        <a href="../cafe9-home/Cafe9Home.html#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change hover:scale-[1.02] active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Visit Us</span>
+        </a>
+        <button id="open-mobile-nav" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- DIGITAL MENU HERO -->
+    <section class="py-section bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">menu_book</span>
+          <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">CAFE #9 DIGITAL MENU · SUGGESTED HIGHLIGHTS</span>
+        </div>
+
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-container text-balance max-w-4xl" data-design-text-token="display-lg">
+          CRAFTED FOR EVERY CRAVING.
+        </h1>
+
+        <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Browse our 7 signature food and beverage categories—from wood-fired style pizzas and crispy burgers to thick cold coffee and warm brownies. Final availability is confirmed at the counter.
+        </p>
+      </div>
+    </section>
+
+    <!-- CATEGORY CARDS OVERVIEW -->
+    <section id="menu-categories" class="py-section bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">SELECT A CATEGORY</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-container" data-design-text-token="headline-lg">
+              Menu Categories
+            </h2>
+          </div>
+          <button id="show-all-categories-btn" type="button" class="self-start sm:self-auto px-gutter-lg py-gutter-sm rounded-full bg-surface-container border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View All Items</span>
+          </button>
+        </div>
+
+        <div id="category-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MENU BOOKLET ITEMS (NO PRICES) -->
+    <section id="menu-items-section" class="py-section bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="active-category-eyebrow" class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">SUGGESTED SELECTION</span>
+            <h2 id="active-category-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-container" data-design-text-token="headline-lg">
+              All Menu Categories
+            </h2>
+          </div>
+
+          <div id="menu-tablist" role="tablist" aria-label="Filter menu categories" class="flex flex-wrap items-center gap-gutter-xs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div id="menu-items-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Shared Shell) -->
+  <footer class="bg-surface-container-low border-t border-outline-variant pt-gutter-xl pb-28">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <svg viewBox="0 0 120 120" class="w-10 h-10 shrink-0" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="#080808" stroke="#C58A25" stroke-width="3"></circle>
+            <text x="60" y="42" text-anchor="middle" fill="#F5EBDD" font-family="Poppins, sans-serif" font-size="11" font-weight="600" letter-spacing="2">CAFE</text>
+            <text x="60" y="82" text-anchor="middle" fill="#F5C400" font-family="Playfair, serif" font-size="40" font-weight="700">#9</text>
+          </svg>
+          <div>
+            <p class="font-title text-title-lg text-on-surface-container" data-design-text-token="title-lg">CAFE #9</p>
+            <p class="font-label text-label-sm text-primary" data-design-text-token="label-sm">CAFE #9 IS ALWAYS FINE.</p>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Your favourite café in Umarkhed for delicious food, refreshing coffee, warm ambience, and memorable celebrations.
+        </p>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Owner: Amol Deosarkar · Umarkhed, Maharashtra
+        </p>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-on-surface-container" data-design-text-token="title-md">Explore</h3>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="../cafe9-home/Cafe9Home.html#home" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">Home</a>
+          <a href="../cafe9-home/Cafe9Home.html#about" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">About Us</a>
+          <a href="#menu-categories" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">Menu</a>
+          <a href="../cafe9-home/Cafe9Home.html#celebrations" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">Celebrations</a>
+          <a href="../cafe9-home/Cafe9Home.html#gallery" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">Gallery</a>
+          <a href="../cafe9-home/Cafe9Home.html#facilities" class="font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">Facilities</a>
+        </div>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-on-surface-container" data-design-text-token="title-md">Connect</h3>
+        <a href="https://www.instagram.com/cafe9_umarkhed/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">
+          <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+          <span>@cafe9_umarkhed</span>
+        </a>
+        <a href="https://maps.app.goo.gl/SH1fEVRa9TGMcapx5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-on-surface-variant hover:text-primary" data-design-text-token="body-md">
+          <span class="material-symbols-outlined" aria-hidden="true">directions</span>
+          <span>Google Maps Directions</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl mt-gutter-xl pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">© 2026 Cafe #9. All Rights Reserved.</p>
+      <p class="font-label text-label-sm text-primary" data-design-text-token="label-sm">CAFE #9 IS ALWAYS FINE.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING STICKY CATEGORY DOCK -->
+  <div class="fixed bottom-6 inset-x-0 z-30 flex justify-center px-gutter-md pointer-events-none">
+    <nav id="floating-category-dock" aria-label="Floating menu category dock" class="pointer-events-auto max-w-full overflow-x-auto no-scrollbar flex items-center gap-gutter-xs p-gutter-xs rounded-full bg-deep-black/90 backdrop-blur-xl border border-outline-variant shadow-2xl">
+      <!-- Populated by JS -->
+    </nav>
+  </div>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <dialog id="mobile-nav-modal" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-nav-title" class="rounded-xl bg-surface-container text-on-surface border border-outline-variant p-gutter-lg w-80 max-w-full backdrop:bg-deep-black/80">
+    <header class="flex items-center justify-between mb-gutter-lg">
+      <h2 id="mobile-nav-title" class="font-title text-title-lg text-primary" data-design-text-token="title-lg">CAFE #9</h2>
+      <button id="close-mobile-nav" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:text-primary">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-sm">
+      <a href="../cafe9-home/Cafe9Home.html#home" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+      <a href="../cafe9-home/Cafe9Home.html#about" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">About Us</a>
+      <a href="#menu-categories" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-primary bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Menu</a>
+      <a href="../cafe9-home/Cafe9Home.html#celebrations" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Celebrations</a>
+      <a href="../cafe9-home/Cafe9Home.html#gallery" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Gallery</a>
+      <a href="../cafe9-home/Cafe9Home.html#facilities" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Facilities</a>
+      <a href="../cafe9-home/Cafe9Home.html#contact" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-lg text-on-surface hover:bg-surface-container-high font-label text-label-lg" data-design-text-token="label-lg">Contact</a>
+    </nav>
+  </dialog>
+
+  <script data-stitch-original-script="422509a06608cc5b===../../images/menu_pizza.jpg|||422509a06608cc5b===../../images/menu_pizza.jpg|||422509a06608cc5b===../../images/menu_pizza.jpg|||422509a06608cc5b===../../images/menu_pizza.jpg|||21d10b9f1174dbe3===../../images/menu_paneer_pizza.jpg|||21d10b9f1174dbe3===../../images/menu_paneer_pizza.jpg|||a69b1b0796197a66===../../images/menu_burger.jpg|||a69b1b0796197a66===../../images/menu_burger.jpg|||a69b1b0796197a66===../../images/menu_burger.jpg|||ad8af469f37e6030===../../images/menu_double_burger.jpg|||ad8af469f37e6030===../../images/menu_double_burger.jpg|||37245d5841078b61===../../images/menu_coffee.jpg|||37245d5841078b61===../../images/menu_coffee.jpg|||37245d5841078b61===../../images/menu_coffee.jpg|||37245d5841078b61===../../images/menu_coffee.jpg|||37245d5841078b61===../../images/menu_coffee.jpg|||b7af02c1fe0a97b1===../../images/menu_cold_coffee.jpg|||b7af02c1fe0a97b1===../../images/menu_cold_coffee.jpg|||500f1181acb4a49c===../../images/menu_sandwich.jpg|||500f1181acb4a49c===../../images/menu_sandwich.jpg|||500f1181acb4a49c===../../images/menu_sandwich.jpg|||500f1181acb4a49c===../../images/menu_sandwich.jpg|||087552e30b3ed297===../../images/menu_paneer_sandwich.jpg|||087552e30b3ed297===../../images/menu_paneer_sandwich.jpg|||43b7231ed7fab095===../../images/menu_brownie.jpg|||43b7231ed7fab095===../../images/menu_brownie.jpg|||43b7231ed7fab095===../../images/menu_brownie.jpg|||b3eb8b48dcaa8607===../../images/menu_brownie_icecream.jpg|||b3eb8b48dcaa8607===../../images/menu_brownie_icecream.jpg|||879795a5bfc90629===../../images/menu_milkshake.jpg|||879795a5bfc90629===../../images/menu_milkshake.jpg|||879795a5bfc90629===../../images/menu_milkshake.jpg|||879795a5bfc90629===../../images/menu_milkshake.jpg|||471193027fedbbab===../../images/menu_kitkat_shake.jpg|||471193027fedbbab===../../images/menu_kitkat_shake.jpg|||cb46fad1b22fd687===../../images/menu_snacks.jpg|||cb46fad1b22fd687===../../images/menu_snacks.jpg|||4e175d75645eb8cd===../../images/menu_peri_fries.jpg|||cb46fad1b22fd687===../../images/menu_snacks.jpg|||4e175d75645eb8cd===../../images/menu_peri_fries.jpg">
+    (function () {
+      var CAFE9_MENU_DATA = [
+        {
+          id: 'pizza',
+          label: 'Pizza',
+          icon: 'local_pizza',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrBU77Uhzp1CkisAcTISYKTddVpOxbKojI0znA_nD6GOEtrPbcYCmyHGOkSn8LQ3OqEAkIs0myPRJIEbd1PYf0mNO4ZxdrECtkWhuDastM4-OjHZ8CM5XVLWnBDzDZCCqDUZO23lgNof3wP6bOQu7hOhrFlDKTD6aee-euyWR5n76rbiQq5tZj3CTPUEQ4ZQpkNC52A49dGBCAc_kzl5E8VC7Si_UDjWZd11wW_7JVLNc2rhqg',
+          tagline: 'Hand-stretched crusts & molten cheese',
+          items: [
+            { name: 'Margherita Pizza', desc: 'Classic tomato base with melted mozzarella and fresh basil leaves.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBU77Uhzp1CkisAcTISYKTddVpOxbKojI0znA_nD6GOEtrPbcYCmyHGOkSn8LQ3OqEAkIs0myPRJIEbd1PYf0mNO4ZxdrECtkWhuDastM4-OjHZ8CM5XVLWnBDzDZCCqDUZO23lgNof3wP6bOQu7hOhrFlDKTD6aee-euyWR5n76rbiQq5tZj3CTPUEQ4ZQpkNC52A49dGBCAc_kzl5E8VC7Si_UDjWZd11wW_7JVLNc2rhqg', badge: 'Suggested' },
+            { name: 'Farmhouse Pizza', desc: 'Loaded with bell peppers, sweet corn, onions, and rich mozzarella.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBU77Uhzp1CkisAcTISYKTddVpOxbKojI0znA_nD6GOEtrPbcYCmyHGOkSn8LQ3OqEAkIs0myPRJIEbd1PYf0mNO4ZxdrECtkWhuDastM4-OjHZ8CM5XVLWnBDzDZCCqDUZO23lgNof3wP6bOQu7hOhrFlDKTD6aee-euyWR5n76rbiQq5tZj3CTPUEQ4ZQpkNC52A49dGBCAc_kzl5E8VC7Si_UDjWZd11wW_7JVLNc2rhqg', badge: 'Suggested' },
+            { name: 'Cheese Burst Pizza', desc: 'Extra molten cheese crust baked until golden and bubbly.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBU77Uhzp1CkisAcTISYKTddVpOxbKojI0znA_nD6GOEtrPbcYCmyHGOkSn8LQ3OqEAkIs0myPRJIEbd1PYf0mNO4ZxdrECtkWhuDastM4-OjHZ8CM5XVLWnBDzDZCCqDUZO23lgNof3wP6bOQu7hOhrFlDKTD6aee-euyWR5n76rbiQq5tZj3CTPUEQ4ZQpkNC52A49dGBCAc_kzl5E8VC7Si_UDjWZd11wW_7JVLNc2rhqg', badge: 'Favourite' },
+            { name: 'Paneer Pizza', desc: 'Spiced paneer cubes paired with crisp veggies and herbs.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrArcjadyo6_5KhvivBA0QHpNq7AyNpKvMIA6AV2tFAeU8g5k8eoPNuyaQ2pUSl9xvHtuPcuzWaJmzNnu2oTOOv1jv4LgEqTmm60Jcm_Lixri_glTxVGkgWP1ekPmqmgqpNLy6oZlaRmY-eX5Q9QVE7KLO1nODooXpwrdGT56AlhQkEahybcQdjc8HgOOF_BYB2vUIPORKXcJ1lDLvsD8R9l9E4u8aJNmdbmINDABqWgczwzFr1HLof2kZE', badge: 'Favourite' },
+            { name: 'Peri Peri Pizza', desc: 'Zesty peri-peri seasoned toppings with a bold smoky finish.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrArcjadyo6_5KhvivBA0QHpNq7AyNpKvMIA6AV2tFAeU8g5k8eoPNuyaQ2pUSl9xvHtuPcuzWaJmzNnu2oTOOv1jv4LgEqTmm60Jcm_Lixri_glTxVGkgWP1ekPmqmgqpNLy6oZlaRmY-eX5Q9QVE7KLO1nODooXpwrdGT56AlhQkEahybcQdjc8HgOOF_BYB2vUIPORKXcJ1lDLvsD8R9l9E4u8aJNmdbmINDABqWgczwzFr1HLof2kZE', badge: 'Suggested' }
+          ]
+        },
+        {
+          id: 'burgers',
+          label: 'Burgers',
+          icon: 'lunch_dining',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrAa_rwaBPOm90HjOOWgo9AblAIl17YFS6FF7lI354MLnxDPV75x2bTnpyuQm-nzVP4iT5R8IMroJkN-66oSxGOJEeEgcX62uHFKQO3LjC1_-eUEvAJVjBs1NkmbPWAoXHQloC_eUHk61Fwql_axwh_J5ygyPxHZieyQc-rSBhs83QKzlF0oaG-XYGTa-LS3weF6Qb_J99ve7p5v2AlTuR6K_u1NdP0hm6O_uGVsowjwwkY_yg',
+          tagline: 'Toasted brioche & crispy patties',
+          items: [
+            { name: 'Classic Veg Burger', desc: 'Crispy vegetable patty with fresh lettuce and signature house sauce.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAa_rwaBPOm90HjOOWgo9AblAIl17YFS6FF7lI354MLnxDPV75x2bTnpyuQm-nzVP4iT5R8IMroJkN-66oSxGOJEeEgcX62uHFKQO3LjC1_-eUEvAJVjBs1NkmbPWAoXHQloC_eUHk61Fwql_axwh_J5ygyPxHZieyQc-rSBhs83QKzlF0oaG-XYGTa-LS3weF6Qb_J99ve7p5v2AlTuR6K_u1NdP0hm6O_uGVsowjwwkY_yg', badge: 'Suggested' },
+            { name: 'Cheese Burger', desc: 'Toasted brioche bun layered with melted cheddar and crisp greens.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAa_rwaBPOm90HjOOWgo9AblAIl17YFS6FF7lI354MLnxDPV75x2bTnpyuQm-nzVP4iT5R8IMroJkN-66oSxGOJEeEgcX62uHFKQO3LjC1_-eUEvAJVjBs1NkmbPWAoXHQloC_eUHk61Fwql_axwh_J5ygyPxHZieyQc-rSBhs83QKzlF0oaG-XYGTa-LS3weF6Qb_J99ve7p5v2AlTuR6K_u1NdP0hm6O_uGVsowjwwkY_yg', badge: 'Favourite' },
+            { name: 'Crispy Burger', desc: 'Golden crunch patty with tangy dressing and crunchy slaw.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC4lYccGnDq5os1Rqp5iBllLxoXOyVyYmUMKlgDkMfrLcVCdP3-ULAAS8ucy86dBlQs_P2vOJW-0LymvnkU68mfq4XkZLygror6yym9I1_uXpKhmEYYx50Bw7-mvHaJDiSZPLeIsH1RQsQo_oHfiGIOnzK_SCQVduwRE67ZZWOFpjfoE2BMZyxWOcWIEuqfRcpU-CPaHoQfAvx2qfGc2SmCWw6kXKif74NdnLkAxS-K7jKRuDxWk9mK-MalRg', badge: 'Suggested' },
+            { name: 'Double Patty Burger', desc: 'Hearty twin patties stacked with double cheese for big appetites.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC4lYccGnDq5os1Rqp5iBllLxoXOyVyYmUMKlgDkMfrLcVCdP3-ULAAS8ucy86dBlQs_P2vOJW-0LymvnkU68mfq4XkZLygror6yym9I1_uXpKhmEYYx50Bw7-mvHaJDiSZPLeIsH1RQsQo_oHfiGIOnzK_SCQVduwRE67ZZWOFpjfoE2BMZyxWOcWIEuqfRcpU-CPaHoQfAvx2qfGc2SmCWw6kXKif74NdnLkAxS-K7jKRuDxWk9mK-MalRg', badge: 'Favourite' }
+          ]
+        },
+        {
+          id: 'coffee',
+          label: 'Coffee & Hot Beverages',
+          icon: 'local_cafe',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrDxLY49nm6bJpEedNHrT3FGxnwDgDlE9_lB_jF10UBrRRNfgzjzE3_7bVEgU0D2y-bXZfIEBW0yxmlk2ukTfZFqKF7ht7716CftJInQVKGQOy5119ID4EucLMpUlZFaaq-eOSxoKYsiiqvHexNOOmGXA4cm7mfdsRHyYQe7mLgkjbtOqNDr8MI5bqWwbjSpQSFXu7y4H5MYaXJ9lG1pikZY2HlgiTNAJrzypyx8HiBPwreOL18',
+          tagline: 'Rich brews & signature cold coffee',
+          items: [
+            { name: 'Espresso', desc: 'Rich, concentrated single-origin shot with a golden crema.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDxLY49nm6bJpEedNHrT3FGxnwDgDlE9_lB_jF10UBrRRNfgzjzE3_7bVEgU0D2y-bXZfIEBW0yxmlk2ukTfZFqKF7ht7716CftJInQVKGQOy5119ID4EucLMpUlZFaaq-eOSxoKYsiiqvHexNOOmGXA4cm7mfdsRHyYQe7mLgkjbtOqNDr8MI5bqWwbjSpQSFXu7y4H5MYaXJ9lG1pikZY2HlgiTNAJrzypyx8HiBPwreOL18', badge: 'Suggested' },
+            { name: 'Cappuccino', desc: 'Balanced espresso topped with velvety steamed milk foam.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDxLY49nm6bJpEedNHrT3FGxnwDgDlE9_lB_jF10UBrRRNfgzjzE3_7bVEgU0D2y-bXZfIEBW0yxmlk2ukTfZFqKF7ht7716CftJInQVKGQOy5119ID4EucLMpUlZFaaq-eOSxoKYsiiqvHexNOOmGXA4cm7mfdsRHyYQe7mLgkjbtOqNDr8MI5bqWwbjSpQSFXu7y4H5MYaXJ9lG1pikZY2HlgiTNAJrzypyx8HiBPwreOL18', badge: 'Suggested' },
+            { name: 'Café Latte', desc: 'Smooth espresso folded into silky warm milk.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDxLY49nm6bJpEedNHrT3FGxnwDgDlE9_lB_jF10UBrRRNfgzjzE3_7bVEgU0D2y-bXZfIEBW0yxmlk2ukTfZFqKF7ht7716CftJInQVKGQOy5119ID4EucLMpUlZFaaq-eOSxoKYsiiqvHexNOOmGXA4cm7mfdsRHyYQe7mLgkjbtOqNDr8MI5bqWwbjSpQSFXu7y4H5MYaXJ9lG1pikZY2HlgiTNAJrzypyx8HiBPwreOL18', badge: 'Suggested' },
+            { name: 'Hot Chocolate', desc: 'Deep cocoa warmth finished with a creamy chocolate swirl.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDxLY49nm6bJpEedNHrT3FGxnwDgDlE9_lB_jF10UBrRRNfgzjzE3_7bVEgU0D2y-bXZfIEBW0yxmlk2ukTfZFqKF7ht7716CftJInQVKGQOy5119ID4EucLMpUlZFaaq-eOSxoKYsiiqvHexNOOmGXA4cm7mfdsRHyYQe7mLgkjbtOqNDr8MI5bqWwbjSpQSFXu7y4H5MYaXJ9lG1pikZY2HlgiTNAJrzypyx8HiBPwreOL18', badge: 'Suggested' },
+            { name: 'Cold Coffee', desc: 'Chilled, frothy blended coffee crafted for warm afternoons.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCnEa_7uAMUxwlMlHlZL5-iv4_ejfvsmmNrhr-lvSC75lVlx735oVKzV5U7FU8DbUuw1fTueVS8Wm_b-dYkC4Q92GSV2FCX2IjJQMq4dySMJ4f9Hb_nasTxHm5U1jBcWM8wH7nmENkDeYbhmLclPzFjQstV9MX43LHGSSphusS8M1zdhDm3trb2I2d9mL-xwNUTtVg25NjoEmGtWnvj44hhKnT3zUIhNF_MsHHs_XnkGpKB-96uqMAK-xE', badge: 'Favourite' },
+            { name: 'Chocolate Coffee', desc: 'Iced coffee infused with rich chocolate syrup.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCnEa_7uAMUxwlMlHlZL5-iv4_ejfvsmmNrhr-lvSC75lVlx735oVKzV5U7FU8DbUuw1fTueVS8Wm_b-dYkC4Q92GSV2FCX2IjJQMq4dySMJ4f9Hb_nasTxHm5U1jBcWM8wH7nmENkDeYbhmLclPzFjQstV9MX43LHGSSphusS8M1zdhDm3trb2I2d9mL-xwNUTtVg25NjoEmGtWnvj44hhKnT3zUIhNF_MsHHs_XnkGpKB-96uqMAK-xE', badge: 'Suggested' }
+          ]
+        },
+        {
+          id: 'sandwiches',
+          label: 'Sandwiches',
+          icon: 'bakery_dining',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrD4oOl7D0PwhsFGaye6x6CKxrTedX3kCjSPlr0ocur596QsefP_dlJITw_Ujh2JjKj24CkYzS7OIvpJWyvStYx7L_AFvMC7P05XyWkQYB2U4FowEjaqSryKDFspKAQ6qV6vGs3O4QMHuPznB-f9UtorJjTnE3RFjLomRWGX4pv_zuSXe2u7LM9EnrvHGs0nt0K9RVvjstKPXYK0go0R-RR37YchExUVu6XR-oQyzSUS5rdnQFob',
+          tagline: 'Golden grilled & stacked club layers',
+          items: [
+            { name: 'Veg Grilled Sandwich', desc: 'Garden-fresh vegetables grilled between golden buttered bread.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD4oOl7D0PwhsFGaye6x6CKxrTedX3kCjSPlr0ocur596QsefP_dlJITw_Ujh2JjKj24CkYzS7OIvpJWyvStYx7L_AFvMC7P05XyWkQYB2U4FowEjaqSryKDFspKAQ6qV6vGs3O4QMHuPznB-f9UtorJjTnE3RFjLomRWGX4pv_zuSXe2u7LM9EnrvHGs0nt0K9RVvjstKPXYK0go0R-RR37YchExUVu6XR-oQyzSUS5rdnQFob', badge: 'Suggested' },
+            { name: 'Cheese Sandwich', desc: 'Melted cheese blend toasted to a crisp golden crunch.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD4oOl7D0PwhsFGaye6x6CKxrTedX3kCjSPlr0ocur596QsefP_dlJITw_Ujh2JjKj24CkYzS7OIvpJWyvStYx7L_AFvMC7P05XyWkQYB2U4FowEjaqSryKDFspKAQ6qV6vGs3O4QMHuPznB-f9UtorJjTnE3RFjLomRWGX4pv_zuSXe2u7LM9EnrvHGs0nt0K9RVvjstKPXYK0go0R-RR37YchExUVu6XR-oQyzSUS5rdnQFob', badge: 'Suggested' },
+            { name: 'Corn Sandwich', desc: 'Sweet corn and creamy herbs grilled until crisp.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD4oOl7D0PwhsFGaye6x6CKxrTedX3kCjSPlr0ocur596QsefP_dlJITw_Ujh2JjKj24CkYzS7OIvpJWyvStYx7L_AFvMC7P05XyWkQYB2U4FowEjaqSryKDFspKAQ6qV6vGs3O4QMHuPznB-f9UtorJjTnE3RFjLomRWGX4pv_zuSXe2u7LM9EnrvHGs0nt0K9RVvjstKPXYK0go0R-RR37YchExUVu6XR-oQyzSUS5rdnQFob', badge: 'Suggested' },
+            { name: 'Paneer Sandwich', desc: 'Seasoned paneer filling with aromatic spices and cheese.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBW6uf77ZRkzI_AWhxumsiUQQFQ2pAzoo0XHtQaYWHajXeA-uQc9-aeVQsj0197SI3z6ZXGQpK9ndYx8YjjmLxWkZGAIvlfNmaPm-VWeun3-f46ThpyS5WU9PQGx--ADwAwthvR4ikeBfoSHGMs1wGiHho_jcntLqsLB-Y-U49XN4QiVk5oWecMAlLiUX6MBao4V0Xt99L1radaCQwBXO9C3SCBugP6BTS1crQVuXba_00yEZyXcgjfrlxdT_5i', badge: 'Favourite' },
+            { name: 'Club Sandwich', desc: 'Triple-layered toasted sandwich stacked for sharing.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBW6uf77ZRkzI_AWhxumsiUQQFQ2pAzoo0XHtQaYWHajXeA-uQc9-aeVQsj0197SI3z6ZXGQpK9ndYx8YjjmLxWkZGAIvlfNmaPm-VWeun3-f46ThpyS5WU9PQGx--ADwAwthvR4ikeBfoSHGMs1wGiHho_jcntLqsLB-Y-U49XN4QiVk5oWecMAlLiUX6MBao4V0Xt99L1radaCQwBXO9C3SCBugP6BTS1crQVuXba_00yEZyXcgjfrlxdT_5i', badge: 'Favourite' }
+          ]
+        },
+        {
+          id: 'brownies',
+          label: 'Brownies & Desserts',
+          icon: 'cake',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrDTnVxGu2g_MpGsybLVXzZbbWDPlVUoDao0G7yxL48EGdu4EZHRlZiZ0hjkUUek3MY30MyGXj28cOs8dIPPoE45aWY3SVUK3qTyAun8_vXze3WdPjUC8f3yBE_oOumDWAvZaCPfDT3Iir2HiE-bYVn8Z8-rpO9E7PZM1_fTXZZQIAii-Ndeu2saiosyZXWTJq3qQpDxWw1rhGhqJasQT73ajgVfrtPGyxoTtyq_UIUTs2UbeH0',
+          tagline: 'Warm chocolate fudge & ice cream',
+          items: [
+            { name: 'Chocolate Brownie', desc: 'Dense, fudgy dark chocolate square baked fresh.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDTnVxGu2g_MpGsybLVXzZbbWDPlVUoDao0G7yxL48EGdu4EZHRlZiZ0hjkUUek3MY30MyGXj28cOs8dIPPoE45aWY3SVUK3qTyAun8_vXze3WdPjUC8f3yBE_oOumDWAvZaCPfDT3Iir2HiE-bYVn8Z8-rpO9E7PZM1_fTXZZQIAii-Ndeu2saiosyZXWTJq3qQpDxWw1rhGhqJasQT73ajgVfrtPGyxoTtyq_UIUTs2UbeH0', badge: 'Suggested' },
+            { name: 'Chocolate Fudge Brownie', desc: 'Warm gooey chocolate fudge brownie with rich cocoa depth.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDTnVxGu2g_MpGsybLVXzZbbWDPlVUoDao0G7yxL48EGdu4EZHRlZiZ0hjkUUek3MY30MyGXj28cOs8dIPPoE45aWY3SVUK3qTyAun8_vXze3WdPjUC8f3yBE_oOumDWAvZaCPfDT3Iir2HiE-bYVn8Z8-rpO9E7PZM1_fTXZZQIAii-Ndeu2saiosyZXWTJq3qQpDxWw1rhGhqJasQT73ajgVfrtPGyxoTtyq_UIUTs2UbeH0', badge: 'Suggested' },
+            { name: 'Brownie with Ice Cream', desc: 'Warm brownie crowned with chilled vanilla ice cream.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBZ4T2sk3n8t1s-8qgB1l7p5f0cjbbCH9_8fG7dC9GSFBSSexVqEsw7-JjS3KsMDLpaZhS3kw2Kyg87e6kRYucF2Sg9Lc0LrT6I3-isYGBE33anfUw7xkO4fK_TxrxVk_ImJU0fQj1AcsfzC4zySdUmp8SpI0aWnh0t01xOL3SNp59T9encLckalyXCXJ5CSf5mWG1LkOaHV2a4wbi-Xd-Ys_bCQPInJTgbgs8fK2ASihdRdUBMG8opVYpoJsN8BQ', badge: 'Favourite' },
+            { name: 'Chocolate Cake', desc: 'Soft, layered chocolate sponge with silky ganache.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBZ4T2sk3n8t1s-8qgB1l7p5f0cjbbCH9_8fG7dC9GSFBSSexVqEsw7-JjS3KsMDLpaZhS3kw2Kyg87e6kRYucF2Sg9Lc0LrT6I3-isYGBE33anfUw7xkO4fK_TxrxVk_ImJU0fQj1AcsfzC4zySdUmp8SpI0aWnh0t01xOL3SNp59T9encLckalyXCXJ5CSf5mWG1LkOaHV2a4wbi-Xd-Ys_bCQPInJTgbgs8fK2ASihdRdUBMG8opVYpoJsN8BQ', badge: 'Suggested' }
+          ]
+        },
+        {
+          id: 'milkshakes',
+          label: 'Milkshakes',
+          icon: 'icecream',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrAbPv5x4AUieq8y2WtHfuSimUU0tYbk32j4fgImYIBTJkl4Ub_ptq7WzQCBBKA9OpTJJHybl_vPivmWAql9Oj4rpACeiQkGoE5UUdp_JssWHwrtZV7aAHJb73eNEJB4fh-LcJHthLzzJHMT5ppqeSOSY1AX8Rxgk0rYq1-GAPe4hQFJdCeoOzdkHoDHtRaXKEB2FmX0h32lHNU6DI8UfZYVxB-8ge3AxnWo8TOpm12a13SUKLZ6iClC',
+          tagline: 'Thick Oreo, KitKat & classic shakes',
+          items: [
+            { name: 'Chocolate Shake', desc: 'Thick, creamy chocolate milkshake blended to perfection.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbPv5x4AUieq8y2WtHfuSimUU0tYbk32j4fgImYIBTJkl4Ub_ptq7WzQCBBKA9OpTJJHybl_vPivmWAql9Oj4rpACeiQkGoE5UUdp_JssWHwrtZV7aAHJb73eNEJB4fh-LcJHthLzzJHMT5ppqeSOSY1AX8Rxgk0rYq1-GAPe4hQFJdCeoOzdkHoDHtRaXKEB2FmX0h32lHNU6DI8UfZYVxB-8ge3AxnWo8TOpm12a13SUKLZ6iClC', badge: 'Suggested' },
+            { name: 'Oreo Shake', desc: 'Crunchy Oreo cookies whipped with chilled cream.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbPv5x4AUieq8y2WtHfuSimUU0tYbk32j4fgImYIBTJkl4Ub_ptq7WzQCBBKA9OpTJJHybl_vPivmWAql9Oj4rpACeiQkGoE5UUdp_JssWHwrtZV7aAHJb73eNEJB4fh-LcJHthLzzJHMT5ppqeSOSY1AX8Rxgk0rYq1-GAPe4hQFJdCeoOzdkHoDHtRaXKEB2FmX0h32lHNU6DI8UfZYVxB-8ge3AxnWo8TOpm12a13SUKLZ6iClC', badge: 'Favourite' },
+            { name: 'Strawberry Shake', desc: 'Sweet strawberry cream shake with a refreshing finish.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbPv5x4AUieq8y2WtHfuSimUU0tYbk32j4fgImYIBTJkl4Ub_ptq7WzQCBBKA9OpTJJHybl_vPivmWAql9Oj4rpACeiQkGoE5UUdp_JssWHwrtZV7aAHJb73eNEJB4fh-LcJHthLzzJHMT5ppqeSOSY1AX8Rxgk0rYq1-GAPe4hQFJdCeoOzdkHoDHtRaXKEB2FmX0h32lHNU6DI8UfZYVxB-8ge3AxnWo8TOpm12a13SUKLZ6iClC', badge: 'Suggested' },
+            { name: 'Vanilla Shake', desc: 'Classic smooth vanilla bean milkshake.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD7ZUU5m60X4OY0zKHHyZiVZ8yGBH1jRTAs65154DPp-2NKm37MuiKtloZzjyMhD4o1oKjiwCdBbJz0Bu5CO9qmh3raqavW1TAahHSvpMoaMYVf9UrPEiXrabewX0lPHiLFXQlP51WqJT7QOW5BU3BeDCT_rymXBfRdsq2pA85wUsCBCMf0GQIYdhmCIErEYQqvwUEeeazWjT0rMBaha3gU3oWgBDmzLXvb7TuvaUpF3inrt-EAu0jfnPAW', badge: 'Suggested' },
+            { name: 'KitKat Shake', desc: 'Crisp chocolate wafer crunch blended into a rich shake.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD7ZUU5m60X4OY0zKHHyZiVZ8yGBH1jRTAs65154DPp-2NKm37MuiKtloZzjyMhD4o1oKjiwCdBbJz0Bu5CO9qmh3raqavW1TAahHSvpMoaMYVf9UrPEiXrabewX0lPHiLFXQlP51WqJT7QOW5BU3BeDCT_rymXBfRdsq2pA85wUsCBCMf0GQIYdhmCIErEYQqvwUEeeazWjT0rMBaha3gU3oWgBDmzLXvb7TuvaUpF3inrt-EAu0jfnPAW', badge: 'Favourite' }
+          ]
+        },
+        {
+          id: 'snacks',
+          label: 'Snacks & Sides',
+          icon: 'fastfood',
+          coverImage: 'https://lh3.googleusercontent.com/aida/ALJJyrAlz0K05V_WGxRNkbTxU420pRFvHOGtUrbxwIu2Yz0B63MOFx6ctzyp0lyBip58of1NOp5scQazCFe-gEriah-hb78Z9_ADbugLMiBG4rdBjav3DUxNg6TZs2ncAMISK4z8twQGbUhC9kpibJd99n0LPmhoaDQHbiD7nUs_o0sX2wHlM0_7pqKtydIGsTzbZSgU72qnG3AJNRLm1EHwlQeQdJwGBvPsEPaP4HrbeVUcAwb4VjU',
+          tagline: 'Crispy fries, garlic bread & nachos',
+          items: [
+            { name: 'French Fries', desc: 'Golden, crisp-salted potato fries served piping hot.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAlz0K05V_WGxRNkbTxU420pRFvHOGtUrbxwIu2Yz0B63MOFx6ctzyp0lyBip58of1NOp5scQazCFe-gEriah-hb78Z9_ADbugLMiBG4rdBjav3DUxNg6TZs2ncAMISK4z8twQGbUhC9kpibJd99n0LPmhoaDQHbiD7nUs_o0sX2wHlM0_7pqKtydIGsTzbZSgU72qnG3AJNRLm1EHwlQeQdJwGBvPsEPaP4HrbeVUcAwb4VjU', badge: 'Suggested' },
+            { name: 'Peri Peri Fries', desc: 'Crispy fries tossed in bold peri-peri spice.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBPJqwFVf0Vbx7XKdZZsGBL9QhmgmYKfzCSkkTk9E0bWOCB-7R5rQu-ojmZMkVK3La4Htvl1-Kr_cYTfd-KgNpuwIRmB9rlbcINzSJ28ZzRTX1tQyne2oT3fJUeVdT_ksWPuEp2si-8MNIFhmPlsW0Mtnavf-DY4cZ9I30vfs51OU4J5P6h1mA-f6g4QdQp7GkxFNlwKbsR9T4bzbYLnzFfGwwTFTP815LUQFPXNIYDf5jMFpAsCxEj', badge: 'Favourite' },
+            { name: 'Garlic Bread', desc: 'Toasted herb garlic bread brushed with warm butter.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAlz0K05V_WGxRNkbTxU420pRFvHOGtUrbxwIu2Yz0B63MOFx6ctzyp0lyBip58of1NOp5scQazCFe-gEriah-hb78Z9_ADbugLMiBG4rdBjav3DUxNg6TZs2ncAMISK4z8twQGbUhC9kpibJd99n0LPmhoaDQHbiD7nUs_o0sX2wHlM0_7pqKtydIGsTzbZSgU72qnG3AJNRLm1EHwlQeQdJwGBvPsEPaP4HrbeVUcAwb4VjU', badge: 'Suggested' },
+            { name: 'Nachos', desc: 'Crunchy tortilla chips served with creamy dip.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBPJqwFVf0Vbx7XKdZZsGBL9QhmgmYKfzCSkkTk9E0bWOCB-7R5rQu-ojmZMkVK3La4Htvl1-Kr_cYTfd-KgNpuwIRmB9rlbcINzSJ28ZzRTX1tQyne2oT3fJUeVdT_ksWPuEp2si-8MNIFhmPlsW0Mtnavf-DY4cZ9I30vfs51OU4J5P6h1mA-f6g4QdQp7GkxFNlwKbsR9T4bzbYLnzFfGwwTFTP815LUQFPXNIYDf5jMFpAsCxEj', badge: 'Suggested' }
+          ]
+        }
+      ];
+
+      var activeCatId = 'all';
+      var categoryCardsGrid = document.getElementById('category-cards-grid');
+      var tablist = document.getElementById('menu-tablist');
+      var floatingDock = document.getElementById('floating-category-dock');
+      var itemsGrid = document.getElementById('menu-items-grid');
+      var activeTitle = document.getElementById('active-category-title');
+      var activeEyebrow = document.getElementById('active-category-eyebrow');
+      var showAllBtn = document.getElementById('show-all-categories-btn');
+
+      function selectCategory(catId, shouldScroll) {
+        activeCatId = catId;
+        renderCategoryCards();
+        renderFilterTabs();
+        renderFloatingDock();
+        renderMenuItems();
+        if (shouldScroll) {
+          var target = document.getElementById('menu-items-section');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      function renderCategoryCards() {
+        if (!categoryCardsGrid) return;
+        categoryCardsGrid.innerHTML = '';
+        CAFE9_MENU_DATA.forEach(function (cat, idx) {
+          var isSelected = activeCatId === cat.id;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('data-component-id', 'card-interactive-2');
+          btn.setAttribute('data-component-type', 'card');
+          btn.setAttribute('data-component-variant', 'interactive');
+          btn.style.animationDelay = (idx * 0.45) + 's';
+          btn.className = 'tilt-card float-card group relative rounded-xl overflow-hidden border text-left flex flex-col justify-end aspect-[4/3] bg-surface-container shadow-lg transition-colors duration-card-tilt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ' +
+            (isSelected ? 'border-primary ring-1 ring-primary' : 'border-outline-variant hover:border-secondary');
+          btn.innerHTML =
+            '<img src="' + cat.coverImage + '" alt="' + cat.label + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">' +
+            '<div class="absolute inset-0 bg-gradient-to-t from-deep-black via-deep-black/80 to-deep-black/20"></div>' +
+            '<div class="relative z-10 p-gutter-lg flex flex-col gap-gutter-xs">' +
+              '<div class="flex items-center justify-between gap-gutter-sm">' +
+                '<span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-deep-black/85 border border-outline-variant font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">' +
+                  '<span class="material-symbols-outlined" aria-hidden="true">' + cat.icon + '</span>' +
+                  '<span>' + cat.items.length + ' Items</span>' +
+                '</span>' +
+              '</div>' +
+              '<h3 class="font-title text-title-lg text-on-surface-container group-hover:text-primary transition-colors duration-state-change" data-design-text-token="title-lg">' + cat.label + '</h3>' +
+              '<p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">' + cat.tagline + '</p>' +
+            '</div>';
+          btn.addEventListener('click', function () {
+            selectCategory(cat.id, true);
+          });
+          categoryCardsGrid.appendChild(btn);
+        });
+      }
+
+      function renderFilterTabs() {
+        if (!tablist) return;
+        tablist.innerHTML = '';
+        var allTab = document.createElement('button');
+        allTab.type = 'button';
+        allTab.setAttribute('role', 'tab');
+        allTab.setAttribute('aria-selected', activeCatId === 'all' ? 'true' : 'false');
+        allTab.className = activeCatId === 'all'
+          ? 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change'
+          : 'px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change';
+        allTab.innerHTML = '<span data-design-text-token="label-sm">All</span>';
+        allTab.addEventListener('click', function () { selectCategory('all', false); });
+        tablist.appendChild(allTab);
+
+        CAFE9_MENU_DATA.forEach(function (cat) {
+          var isSel = activeCatId === cat.id;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          btn.className = isSel
+            ? 'px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change'
+            : 'px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change';
+          btn.innerHTML = '<span data-design-text-token="label-sm">' + cat.label + '</span>';
+          btn.addEventListener('click', function () { selectCategory(cat.id, false); });
+          tablist.appendChild(btn);
+        });
+      }
+
+      function renderFloatingDock() {
+        if (!floatingDock) return;
+        floatingDock.innerHTML = '';
+
+        var shortLabels = {
+          pizza: 'Pizza',
+          burgers: 'Burgers',
+          coffee: 'Coffee',
+          sandwiches: 'Sandwiches',
+          brownies: 'Brownies',
+          milkshakes: 'Shakes',
+          snacks: 'Snacks'
+        };
+
+        var allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = (activeCatId === 'all'
+          ? 'bg-primary text-on-primary'
+          : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container') +
+          ' shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change';
+        allBtn.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">restaurant_menu</span><span data-design-text-token="label-sm">All</span>';
+        allBtn.addEventListener('click', function () { selectCategory('all', true); });
+        floatingDock.appendChild(allBtn);
+
+        CAFE9_MENU_DATA.forEach(function (cat) {
+          var isSel = activeCatId === cat.id;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = (isSel
+            ? 'bg-primary text-on-primary'
+            : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container') +
+            ' shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change';
+          btn.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">' + cat.icon + '</span><span data-design-text-token="label-sm">' + (shortLabels[cat.id] || cat.label) + '</span>';
+          btn.addEventListener('click', function () { selectCategory(cat.id, true); });
+          floatingDock.appendChild(btn);
+        });
+      }
+
+      function renderMenuItems() {
+        if (!itemsGrid) return;
+        itemsGrid.innerHTML = '';
+
+        var list = [];
+        if (activeCatId === 'all') {
+          if (activeTitle) activeTitle.textContent = 'All Menu Categories';
+          if (activeEyebrow) activeEyebrow.textContent = 'SUGGESTED SELECTION · NO PRICES';
+          CAFE9_MENU_DATA.forEach(function (cat) {
+            cat.items.forEach(function (item) {
+              list.push({ catLabel: cat.label, item: item });
+            });
+          });
+        } else {
+          var selectedCat = CAFE9_MENU_DATA.find(function (c) { return c.id === activeCatId; });
+          if (selectedCat) {
+            if (activeTitle) activeTitle.textContent = selectedCat.label;
+            if (activeEyebrow) activeEyebrow.textContent = selectedCat.tagline.toUpperCase();
+            selectedCat.items.forEach(function (item) {
+              list.push({ catLabel: selectedCat.label, item: item });
+            });
+          }
+        }
+
+        list.forEach(function (entry, idx) {
+          var item = entry.item;
+          var card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.style.animationDelay = ((idx % 6) * 0.4) + 's';
+          card.className = 'tilt-card float-card group flex flex-col rounded-xl bg-surface-container border border-outline-variant overflow-hidden shadow-lg transition-colors duration-card-tilt hover:border-secondary';
+          card.innerHTML =
+            '<div class="aspect-[4/3] w-full overflow-hidden bg-surface-container-low">' +
+              '<img src="' + item.image + '" alt="' + item.name + '" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">' +
+            '</div>' +
+            '<div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">' +
+              '<header class="flex items-center justify-between gap-gutter-sm">' +
+                '<h3 class="font-title text-title-lg text-on-surface-container" data-design-text-token="title-lg">' + item.name + '</h3>' +
+                '<span class="font-label text-label-sm text-primary uppercase shrink-0" data-design-text-token="label-sm">' + item.badge + '</span>' +
+              '</header>' +
+              '<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">' + item.desc + '</p>' +
+              '<div class="mt-auto pt-gutter-xs">' +
+                '<span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">' + entry.catLabel + '</span>' +
+              '</div>' +
+            '</div>';
+          itemsGrid.appendChild(card);
+        });
+      }
+
+      if (showAllBtn) {
+        showAllBtn.addEventListener('click', function () {
+          selectCategory('all', true);
+        });
+      }
+
+      // Mobile nav drawer
+      var mobileModal = document.getElementById('mobile-nav-modal');
+      var openMobileBtn = document.getElementById('open-mobile-nav');
+      var closeMobileBtn = document.getElementById('close-mobile-nav');
+      if (openMobileBtn && mobileModal) openMobileBtn.addEventListener('click', function () { mobileModal.showModal(); });
+      if (closeMobileBtn && mobileModal) closeMobileBtn.addEventListener('click', function () { mobileModal.close(); });
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () { if (mobileModal) mobileModal.close(); });
+      });
+
+      renderCategoryCards();
+      renderFilterTabs();
+      renderFloatingDock();
+      renderMenuItems();
+    })();
+  </script>
+
+
+</body></html>
