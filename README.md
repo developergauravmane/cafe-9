@@ -1,43 +1,160 @@
-# Cafe #9 Umarkhed — Cinematic 3D Web Experience
+# ☕ Cafe #9 — Premium 3D Café Website
 
-Official website and interactive digital menu for **Cafe #9**, Umarkhed, Maharashtra, India.
+<p align="center">
+  <strong>CAFE #9 IS ALWAYS FINE.</strong>
+</p>
 
-- **Tagline**: *Cafe #9 Is Always Fine.*
-- **Owner**: Amol Deosarkar
-- **Instagram**: [@cafe9_umarkhed](https://www.instagram.com/cafe9_umarkhed/)
-- **Google Maps**: [Directions to Cafe #9](https://maps.app.goo.gl/SH1fEVRa9TGMcapx5)
+<p align="center">
+  A premium, cinematic and interactive digital experience for Cafe #9, Umarkhed.
+</p>
 
-## Tech Stack
+<p align="center">
+  🌐 **Live Website:** https://cafe-9-one.vercel.app/
+</p>
 
-- **Frontend**: React 19, TypeScript, Tailwind CSS v4, Three.js (procedural 3D coffee cup, metallic 3D `#9`, coffee beans, GLSL steam shaders), GSAP + ScrollTrigger, Framer Motion, Web Audio API
-- **Backend**: Node.js, Express (`server.ts`), MongoDB (primary via `MONGODB_URI`) with automatic embedded SQLite (`node:sqlite`) persistence fallback when `MONGODB_URI` is unset, Nodemailer owner email notifications, server-side validation, honeypot spam protection, and IP rate limiting.
+---
 
-## Local Setup
+## ✨ About the Project
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Configure environment variables (copy `.env.example` to `.env` or set secrets in your hosting environment):
-   - `MONGODB_URI`: Optional MongoDB connection string. If omitted, enquiries are automatically saved to `data/cafe9_enquiries.sqlite`.
-   - `MONGODB_DB_NAME`: MongoDB database name (defaults to `cafe9_umarkhed`).
-   - `OWNER_EMAIL`: Email address where new contact and celebration enquiries should be sent.
-   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`: SMTP credentials for Nodemailer owner email notifications.
-3. Run development server (Express + Vite middleware on port 3000):
-   ```bash
-   npm run dev
-   ```
+**Cafe #9** is a modern, premium café website designed to bring the café's identity to life through immersive visuals, interactive elements, cinematic animations and a beautiful digital menu.
 
-## Production Build & Deployment
+The website combines modern UI/UX design with 3D experiences to create an engaging digital presence for customers.
+
+**Brand:** Cafe #9  
+**Location:** Umarkhed, Maharashtra, India  
+**Owner:** Amol Deosarkar  
+**Tagline:** Cafe #9 Is Always Fine.
+
+## 🚀 Live Demo
+
+Explore the website:
+
+👉 https://cafe-9-one.vercel.app/
+
+## 🎨 Key Features
+
+- **Cinematic Intro Animation** — Premium logo reveal and animated opening experience.
+- **Interactive 3D Hero Section** — Immersive visuals and dynamic interactions.
+- **3D Animations** — Modern motion effects and interactive visual elements.
+- **Premium UI/UX** — Elegant black, gold and warm café-inspired design.
+- **Interactive Digital Menu** — Beautiful food and beverage presentation.
+- **Celebration Section** — Dedicated experience for birthdays, anniversaries and special occasions.
+- **Photo Gallery** — Showcasing café ambience and special moments.
+- **Interactive Navigation** — Smooth navigation and responsive mobile menu.
+- **Contact Form** — Customer enquiry experience.
+- **Celebration Enquiry Form** — Enquiry submission for special celebrations.
+- **Responsive Design** — Optimized for desktop, tablet and mobile devices.
+- **Instagram Integration** — Direct connection to the official café profile.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| TypeScript | Type-safe development |
+| Vite | Development and build tooling |
+| Three.js | 3D graphics |
+| GSAP | Advanced animations |
+| CSS3 | Styling and visual effects |
+| Node.js | Backend runtime |
+| Express | Backend APIs |
+| MongoDB | Data storage |
+
+*Technologies listed represent the project implementation and intended integrations; verify optional packages and production services against the deployed source.*
+
+## 📂 Project Structure
+
+```text
+cafe-9/
+│
+├── public/
+│   └── assets/
+│
+├── design/
+│
+├── server/
+│   ├── mailer.ts
+│   ├── storage.ts
+│   └── validation.ts
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── three/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+│
+├── index.html
+├── server.ts
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+## 💻 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/developergauravmane/cafe-9.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd cafe-9
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file using `.env.example` and configure the required values.
+
+Never commit secret credentials to GitHub.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+### 6. Build for production
 
 ```bash
 npm run build
-NODE_ENV=production npm start
 ```
 
-- `npm run build` outputs the compiled frontend into `dist/`.
-- `npm start` executes `node server.ts` (Node 22+ native TypeScript support) to serve both the `/api/*` enquiry endpoints and the production frontend.
+## 📸 Brand & Social Media
 
-## Updating the Digital Menu
+**Cafe #9 — Umarkhed**
 
-Edit `/src/data/cafeData.ts` (`CAFE9_MENU_DATA`) to add, update, or remove verified categories and dishes.
+Instagram: https://www.instagram.com/cafe9_umarkhed/
+
+Google Maps: https://maps.app.goo.gl/SH1fEVRa9TGMcapx5
+
+## 🌍 Deployment
+
+The website is deployed using **Vercel**.
+
+Live URL: https://cafe-9-one.vercel.app/
+
+## 🎯 Project Goal
+
+To create more than just a café website — an immersive digital brand experience that communicates the personality, atmosphere and identity of Cafe #9 through modern web technologies, cinematic animations and premium design.
+
+---
+
+<p align="center">
+  **CAFE #9 IS ALWAYS FINE. ☕**
+</p>
+
+<p align="center">
+  Designed & Developed by **Gaurav Mane**
+</p>
