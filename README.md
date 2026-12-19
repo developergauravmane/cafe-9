@@ -1,43 +1,171 @@
-# Cafe #9 Umarkhed — Cinematic 3D Web Experience
+# ☕ CAFE #9 — IS ALWAYS FINE.
 
-Official website and interactive digital menu for **Cafe #9**, Umarkhed, Maharashtra, India.
+<h3 align="center">A PREMIUM DIGITAL CAFÉ EXPERIENCE</h3>
 
-- **Tagline**: *Cafe #9 Is Always Fine.*
-- **Owner**: Amol Deosarkar
-- **Instagram**: [@cafe9_umarkhed](https://www.instagram.com/cafe9_umarkhed/)
-- **Google Maps**: [Directions to Cafe #9](https://maps.app.goo.gl/SH1fEVRa9TGMcapx5)
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-CAFE%20%239-8B5E3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-LIVE-2EA44F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-E6A23C?style=for-the-badge" />
+</p>
 
-## Tech Stack
+<p align="center">
+  <a href="https://cafe-9-one.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_EXPLORE_LIVE_WEBSITE-Visit_Now-111827?style=for-the-badge" />
+  </a>
+</p>
 
-- **Frontend**: React 19, TypeScript, Tailwind CSS v4, Three.js (procedural 3D coffee cup, metallic 3D `#9`, coffee beans, GLSL steam shaders), GSAP + ScrollTrigger, Framer Motion, Web Audio API
-- **Backend**: Node.js, Express (`server.ts`), MongoDB (primary via `MONGODB_URI`) with automatic embedded SQLite (`node:sqlite`) persistence fallback when `MONGODB_URI` is unset, Nodemailer owner email notifications, server-side validation, honeypot spam protection, and IP rate limiting.
+<p align="center">
+  A cinematic, immersive and interactive website crafted to bring the Cafe #9 brand to life.
+</p>
 
-## Local Setup
+---
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Configure environment variables (copy `.env.example` to `.env` or set secrets in your hosting environment):
-   - `MONGODB_URI`: Optional MongoDB connection string. If omitted, enquiries are automatically saved to `data/cafe9_enquiries.sqlite`.
-   - `MONGODB_DB_NAME`: MongoDB database name (defaults to `cafe9_umarkhed`).
-   - `OWNER_EMAIL`: Email address where new contact and celebration enquiries should be sent.
-   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`: SMTP credentials for Nodemailer owner email notifications.
-3. Run development server (Express + Vite middleware on port 3000):
-   ```bash
-   npm run dev
-   ```
+## ✦ PROJECT OVERVIEW
 
-## Production Build & Deployment
+**Cafe #9** is a premium digital experience created for a café located in Umarkhed, Maharashtra.
 
-```bash
-npm run build
-NODE_ENV=production npm start
+Designed with a strong focus on modern aesthetics, immersive 3D visuals, smooth interactions and thoughtful user experience, this website transforms a traditional café website into an engaging digital destination.
+
+Every section is designed to reflect the café's identity, atmosphere and personality.
+
+## ✨ EXPERIENCE & FEATURES
+
+| Feature | Description |
+|---|---|
+| 🎬 Cinematic Intro | Immersive opening experience |
+| 🌌 3D Hero | Interactive visual experience |
+| ☕ Digital Menu | Modern interactive food menu |
+| 🎨 Premium UI/UX | Elegant visual identity |
+| 🎉 Celebrations | Birthday and event enquiries |
+| 🖼️ Gallery | Café and experience showcase |
+| 📩 Contact | Customer enquiry experience |
+| 📱 Responsive | Mobile and desktop friendly |
+
+## 🧰 TECHNOLOGY STACK
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,js,html,css,threejs,nodejs" />
+</p>
+
+- **Frontend:** React, TypeScript
+- **Build Tool:** Vite
+- **Styling:** CSS3
+- **Interactions:** JavaScript
+- **Visual Experience:** 3D / WebGL technologies
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
+
+## 🎥 LIVE EXPERIENCE
+
+<p align="center">
+  <a href="https://cafe-9-one.vercel.app/">
+    <img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE-CAFE_%239-8B5E3C?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/cafe9_umarkhed/">Instagram</a> •
+  <a href="https://maps.app.goo.gl/SH1fEVRa9TGMcapx5">Google Maps</a>
+</p>
+
+## 📂 PROJECT ARCHITECTURE
+
+```text
+cafe-9/
+│
+├── design/
+├── public/
+│   └── assets/
+│
+├── server/
+│   ├── mailer.ts
+│   ├── storage.ts
+│   └── validation.ts
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── three/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+│
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
 ```
 
-- `npm run build` outputs the compiled frontend into `dist/`.
-- `npm start` executes `node server.ts` (Node 22+ native TypeScript support) to serve both the `/api/*` enquiry endpoints and the production frontend.
+## ⚡ GETTING STARTED
 
-## Updating the Digital Menu
+Run the project locally:
 
-Edit `/src/data/cafeData.ts` (`CAFE9_MENU_DATA`) to add, update, or remove verified categories and dishes.
+**1. Clone Repository**
+
+```bash
+git clone https://github.com/developergauravmane/cafe-9.git
+```
+
+**2. Navigate to Project**
+
+```bash
+cd cafe-9
+```
+
+**3. Install Dependencies**
+
+```bash
+npm install
+```
+
+**4. Start Development Server**
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+## 📍 BRAND INFORMATION
+
+**Cafe #9 — Is Always Fine.**
+
+- Location: Umarkhed, Maharashtra, India
+- Instagram: [@cafe9_umarkhed](https://www.instagram.com/cafe9_umarkhed/)
+- Website: [cafe-9-one.vercel.app](https://cafe-9-one.vercel.app/)
+
+---
+
+## 👨‍💻 DESIGNED & DEVELOPED BY
+
+<h2 align="center">GAURAV MANE</h2>
+
+<p align="center">
+  <strong>Creative Developer | UI/UX Designer | Digital Experience Creator</strong>
+</p>
+
+<p align="center">
+  Building modern websites with creativity, technology and attention to detail.
+</p>
+
+<p align="center">
+  <a href="https://github.com/developergauravmane">
+    <img src="https://img.shields.io/badge/GITHUB-Developer_Gaurav_Mane-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Turning creative ideas into meaningful digital experiences.</em>
+</p>
+
+---
+
+<p align="center">
+  ☕ <strong>CAFE #9 IS ALWAYS FINE.</strong>
+</p>
+
+<p align="center">
+  <sub>Crafted with creativity & passion · © 2026 Cafe #9</sub>
+</p>
